@@ -552,9 +552,9 @@ Research interests:
 - Climate Intelligence
 - Data Science
 
-🔗 GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+🔗 GitHub: https://github.com/mayanksisodia224-cyber
 
-🔗 LinkedIn: [Your LinkedIn Profile](YOUR-LINKEDIN-URL)
+🔗 LinkedIn: https://www.linkedin.com/in/mayank-sisodia-b1432b343/
 
 ---
 
